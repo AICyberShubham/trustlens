@@ -1,0 +1,40 @@
+# --- Web ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# --- Core numerics / vision ---
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+pillow==10.4.0
+scikit-image==0.24.0
+scipy==1.13.1
+
+# --- ML runtimes ---
+# torch/torchvision/torchaudio are pinned to CPU wheels by default.
+# Override with the appropriate CUDA index-url in your Dockerfile for GPU.
+torch==2.4.1
+torchvision==0.19.1
+torchaudio==2.4.1
+onnxruntime==1.19.2
+transformers==4.44.2
+huggingface-hub==0.25.1
+safetensors==0.4.5
+
+# --- Face / landmarks / identity ---
+mediapipe==0.10.14
+insightface==0.7.3
+
+# --- Audio ---
+openai-whisper==20240930
+librosa==0.10.2.post1
+soundfile==0.12.1
+
+# --- Utils ---
+ffmpeg-python==0.2.0
+python-magic==0.4.27
+loguru==0.7.2
+cachetools==5.5.0
+tenacity==9.0.0
