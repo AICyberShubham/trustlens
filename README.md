@@ -42,6 +42,6 @@ uvicorn app.main:app --reload --port 8000
 
 ## Deploy
 
-Create a Blueprint on Render from this repository and add `GEMINI_API_KEY` when
-prompted. The web app runs as a Node server; GitHub Pages does not run its
-server-side analysis routes.
+Open [TruthLens AI](https://truthlens-lso6.onrender.com/). The GitHub Pages
+URL redirects here. The app needs `GEMINI_API_KEY` set in Render; GitHub Pages
+only serves the redirect and cannot run the server-side analysis routes.
