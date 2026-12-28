@@ -42,6 +42,6 @@ uvicorn app.main:app --reload --port 8000
 
 ## Deploy
 
-Open [TruthLens AI](https://truthlens-lso6.onrender.com/). The GitHub Pages
-URL redirects here. The app needs `GEMINI_API_KEY` set in Render; GitHub Pages
-only serves the redirect and cannot run the server-side analysis routes.
+Open [TruthLens AI](https://aicybershubham.github.io/trustlens/). GitHub Pages
+embeds the app, while its server-side analysis runs on Render. Set
+`GEMINI_API_KEY` in Render; GitHub Pages cannot host server routes.
